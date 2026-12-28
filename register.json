@@ -1,10 +1,10 @@
 {
-  "version": "0.1",
+  "version": "0.1.1",
   "date": "28 December 2026",
   "creators": "Mack Grenfell and Wilhelm Klopp",
-  "groups": 117,
-  "records": 260,
-  "links": 143,
+  "groups": 116,
+  "records": 256,
+  "links": 140,
   "rows": [
     {
       "id": "S001",
@@ -913,48 +913,6 @@
       "kind": "Bible",
       "recordA": "990051917070205171",
       "recordB": "990051914310205171",
-      "proposal": "Mack Grenfell",
-      "creators": "Mack Grenfell and Wilhelm Klopp"
-    },
-    {
-      "id": "R671",
-      "title": "A spoils comparison in Rashi on Exodus",
-      "a": "T-S NS 332.95",
-      "b": "T-S NS 332.91",
-      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00332-00095/1",
-      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00332-00091/1",
-      "note": "The split in “twelve” reverses to a split in “spoils”. The compact square writing has the same angular final mem and thin folded lamed. Two short commentary rows occupy the height of one row of the larger Hebrew.",
-      "kind": "Bible",
-      "recordA": "990051735090205171",
-      "recordB": "990051735050205171",
-      "proposal": "Mack Grenfell",
-      "creators": "Mack Grenfell and Wilhelm Klopp"
-    },
-    {
-      "id": "R677",
-      "title": "Miriam takes the timbrel",
-      "a": "T-S NS 332.91",
-      "b": "T-S NS 332.94",
-      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00332-00091/1",
-      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00332-00094/1",
-      "note": "The same placement works for two sizes of writing. The upper translation has about 4.7 mm between rows, the vocalized Hebrew below about 8.9 mm. The tall lamed curls inward, and the sloping heads of shin meet at a wide base.",
-      "kind": "Bible",
-      "recordA": "990051735050205171",
-      "recordB": "990051735080205171",
-      "proposal": "Mack Grenfell",
-      "creators": "Mack Grenfell and Wilhelm Klopp"
-    },
-    {
-      "id": "R678",
-      "title": "The twelve springs at Elim",
-      "a": "T-S NS 332.91",
-      "b": "T-S NS 332.148",
-      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00332-00091/1",
-      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00332-00148/1",
-      "note": "The rounded top and a small flare on the side enter different steps of the same notch. The two placements need equal and opposite rotations of four degrees.",
-      "kind": "Bible",
-      "recordA": "990051735050205171",
-      "recordB": "990051735620205171",
       "proposal": "Mack Grenfell",
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
@@ -2021,6 +1979,38 @@
       "recordB": "990051442410205171",
       "proposal": "Mack Grenfell",
       "creators": "Mack Grenfell and Wilhelm Klopp"
+    }
+  ],
+  "withdrawn": [
+    {
+      "id": "R671",
+      "title": "A spoils comparison in Rashi on Exodus",
+      "a": "T-S NS 332.95",
+      "b": "T-S NS 332.91",
+      "recordA": "990051735090205171",
+      "recordB": "990051735050205171",
+      "version": "0.1.1",
+      "reason": "Printed, not handwritten. Both pieces come from a page with a running header, cast square and Rashi type and five texts, the layout of the polyglot Pentateuch printed in Constantinople in 1546."
+    },
+    {
+      "id": "R677",
+      "title": "Miriam takes the timbrel",
+      "a": "T-S NS 332.91",
+      "b": "T-S NS 332.94",
+      "recordA": "990051735050205171",
+      "recordB": "990051735080205171",
+      "version": "0.1.1",
+      "reason": "Printed, not handwritten. Both pieces come from a page with a running header, cast square and Rashi type and five texts, the layout of the polyglot Pentateuch printed in Constantinople in 1546."
+    },
+    {
+      "id": "R678",
+      "title": "The twelve springs at Elim",
+      "a": "T-S NS 332.91",
+      "b": "T-S NS 332.148",
+      "recordA": "990051735050205171",
+      "recordB": "990051735620205171",
+      "version": "0.1.1",
+      "reason": "Printed, not handwritten. Both pieces come from a page with a running header, cast square and Rashi type and five texts, the layout of the polyglot Pentateuch printed in Constantinople in 1546."
     }
   ]
 }

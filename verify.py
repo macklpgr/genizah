@@ -28,6 +28,7 @@ for entry in data['rows']:
     graph.setdefault(a, set()).add(b)
     graph.setdefault(b, set()).add(a)
 
+assert ids.isdisjoint(w['id'] for w in data.get('withdrawn', []))
 left = set(graph)
 groups = 0
 while left:

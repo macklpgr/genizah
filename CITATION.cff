@@ -8,7 +8,7 @@ authors:
   - family-names: Klopp
     given-names: Wilhelm
 date-released: 2026-12-28
-version: "0.1"
+version: "0.1.1"
 license: CC-BY-NC-4.0
 url: "https://mackgrenfell.com/genizah"
 repository-code: "https://github.com/macklpgr/genizah"
