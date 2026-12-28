@@ -1,0 +1,29 @@
+# Sources and credits
+
+**Mack Grenfell and Wilhelm Klopp** · Equal contributors
+
+We used machine readings to find leads, then tested how the proposed placement constrains text and layout. AI systems assisted with code, candidate generation, readings, criticism, translation and writing. The project used OpenAI Codex and Google Gemini for research tasks and Anthropic Claude Opus for the interactive page design. AI review is fallible. Images can also show more than one object or a mounting strip. The manuscripts themselves have not been examined in person for this register.
+
+## Records
+
+- The two links per row go to the [Cambridge Digital Library](https://cudl.lib.cam.ac.uk/), the [Princeton Geniza Project](https://geniza.princeton.edu/) or the [National Library of Israel](https://www.nli.org.il/en/manuscripts). They identify sources for checking the proposed relationship. A linked record need not endorse the proposal.
+- [Princeton Geniza Project metadata](https://github.com/princetongenizalab/pgp-metadata), Princeton University, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), informed shelfmark disambiguation, catalogue cross-checks and the identification of prior contributions. See the linked documents for specific scholars, editions and image credits.
+- [Geniza Fragments Status](https://kashi-noam.github.io/geniza-fragments-status/#joins) supplied a second check against recorded associations, including public Friedberg data. [Dicta Genizah Search](https://genizahsearch.com/) assisted with verification. No restricted records are reproduced here.
+- The literary studies refer to Michael L. Klein, *Targumic Manuscripts in the Cambridge Genizah Collections* (Cambridge University Press, 1992), through indexed catalogue descriptions. The individual paper gives entry numbers and the limits of that check.
+
+## Machine readings
+
+[MiDRASH Automatic Transcriptions of the Cairo Geniza Fragments](https://doi.org/10.5281/zenodo.17734473), version 0.8, 2025. Machine readings from Kraken. Segmentation and transcription are noisy, particularly on multi-column and Arabic material.
+
+The transcription is © Daniel Stoekl Ben Ezra, Luigi Bambaci, Benjamin Kiessling, Hayim Lapin, Nurit Ezer, Elena Lolli, Marina Rustow, Nachum Dershowitz, Berat Kurar Barakat, Sharva Gogawale, Avi Shmidman, Moshe Lavee, Tsafra Siew, Vered Raziel Kretzmer, Daria Vasyutinsky Shapira, Judith Olszowy-Schlanger and Yitzchak Gila, 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Textual normalizations, proposals, readings of damaged letters and English renderings are working interpretations. Cite the library and scholarly edition when one exists. No ownership of the library photographs is claimed.
+
+## Earlier scholarship and case credit
+
+The register uses short research notes. These describe why a pair is worth checking and are not exhaustive bibliographies. The examples below record some important dependencies.
+
+- S001 compares the separately catalogued Goitein readings of [7600](https://geniza.princeton.edu/en/documents/7600/) and [2473](https://geniza.princeton.edu/en/documents/2473/). Mack Grenfell’s documentary search proposed the pairing.
+- S041, S118 and S135 build on Alan Elbaum’s earlier identifications in [3609](https://geniza.princeton.edu/en/documents/3609/) and [7598](https://geniza.princeton.edu/en/documents/7598/). Wilhelm Klopp checked the month and identified a second insertion. The previously assembled groups are not claimed as our work.
+- W286, W2972, W2973, W312 and W317 were proposed by Wilhelm Klopp. Work by Mack Grenfell included page assembly, physical comparison and testing rival readings. The doubtful first transition of W312 is excluded from the supporting evidence in the Torah paper.
+- M007 extends Wilhelm Klopp’s Numbers reconstruction. R167 was also independently recovered by Wilhelm Klopp. The register credits the initial proposal separately from joint review.
+
+The three papers and data should be cited with both project creators. Please report overlooked earlier identifications using the case ID.

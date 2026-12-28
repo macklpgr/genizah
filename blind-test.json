@@ -1,0 +1,9 @@
+{
+  "creators": "Mack Grenfell and Wilhelm Klopp",
+  "scored_utc": "2026-12-27T17:55:15+00:00",
+  "recorded_physical_joins": {"accepted":41,"rejected":3,"abstained":256},
+  "constructed_alternatives": {"accepted":0,"rejected":17,"abstained":283},
+  "rules_sha256": "e60fcbf822b4ee9dd255d68d1a7779e88a36f201c45dae6f0eb5d201cbe3fab7",
+  "decisions_sha256": "883073d34079783758d214a67157b20864cd609c43c928e90a95d5a85e2395ed",
+  "scope": "Aggregate results of a separate blind exercise. No new proposals included."
+}
