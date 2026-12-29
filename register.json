@@ -1,10 +1,10 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "date": "29 December 2026",
   "creators": "Mack Grenfell and Wilhelm Klopp",
-  "groups": 218,
-  "records": 466,
-  "links": 248,
+  "groups": 227,
+  "records": 484,
+  "links": 257,
   "rows": [
     {
       "id": "S001",
@@ -1939,6 +1939,20 @@
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
     {
+      "id": "R559",
+      "title": "The floor of the Tabernacle and the carved gourds",
+      "a": "T-S NS 318.86",
+      "b": "T-S NS 302.28",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00318-00086/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00302-00028/1",
+      "note": "Two biblical quotations in a glossary break inside words, first “the Tabernacle” and then “and he carved”. On the back, the cut leaves the last letter of “all of them” on its own. The top margins on both pieces measure about 27 mm.",
+      "kind": "Commentary and other works",
+      "recordA": "990051711690205171",
+      "recordB": "990051694640205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
       "id": "R564",
       "title": "The fall of the Temple",
       "a": "ENA NS 78.2",
@@ -1967,6 +1981,34 @@
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
     {
+      "id": "R570",
+      "title": "Glory dwells in our land",
+      "a": "T-S AS 129.206",
+      "b": "T-S AS 129.3",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00129-00206/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00129-00003/1",
+      "note": "Four lines of Psalm 85 run across the break. The left strip completes “those who fear him” and “in our land”. On the other side a prayer continues across the same gap, though one letter at the tear remains uncertain.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052102460205171",
+      "recordB": "990052100430205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R571",
+      "title": "The vines are in bloom",
+      "a": "T-S AS 116.504",
+      "b": "T-S NS 118.30",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00116-00504/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00118-00030/1",
+      "note": "The diagonal tear splits the word for “blooming” after its fourth letter. On the next line the two pieces give branches and cut thorns. On the back the first letters of successive lines on one piece line up with the rhyming endings on the other.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052061020205171",
+      "recordB": "990051479620205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
       "id": "R579",
       "title": "Why do you send us back empty-handed?",
       "a": "T-S NS 278.163",
@@ -1977,6 +2019,20 @@
       "kind": "Prayer and poetry",
       "recordA": "990051660380205171",
       "recordB": "990053561760205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R588",
+      "title": "Balm, honey and a plea for forgiveness",
+      "a": "T-S Misc. 22.156",
+      "b": "T-S Misc. 11.15",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-MISC-00022-00156/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-MISC-00011-00015/1",
+      "note": "Two strips divide the words for “their father” and “a little” in the list of gifts Jacob sends to Egypt. On the other side, the last line about Moses ends on both strips above the same deep margin.",
+      "kind": "Prayer and poetry",
+      "recordA": "990051369480205171",
+      "recordB": "990051358260205171",
       "proposal": "Mack Grenfell",
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
@@ -2397,6 +2453,76 @@
       "kind": "Prayer and poetry",
       "recordA": "990052062830205171",
       "recordB": "990051490460205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R750",
+      "title": "More sins than the tongue can tell",
+      "a": "T-S 10 K 18.6",
+      "b": "T-S NS 126.35",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-K-00018-00006/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00126-00035/1",
+      "note": "A narrow tongue of paper carries the start of the word for “have grown numerous”. Its last letters survive on the other piece, followed by “my sins”. The folds line up, and a shallower break matches on the left.",
+      "kind": "Prayer and poetry",
+      "recordA": "990051242410205171",
+      "recordB": "990051489390205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R752",
+      "title": "A knife two necks long",
+      "a": "T-S Ar. 49.11",
+      "b": "T-S AS 175.58",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AR-00049-00011/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00175-00058/1",
+      "note": "The Arabic explanation gives the length of the knife as twice the width of the neck. The Hebrew quotation ends on one piece with “a full” and resumes on the other with “neck”. On the back a list of four signs leads into a discussion of all four.",
+      "kind": "Commentary and other works",
+      "recordA": "990051072710205171",
+      "recordB": "990052251360205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R754",
+      "title": "A lifetime measured in handbreadths",
+      "a": "T-S AS 114.78",
+      "b": "T-S AS 112.294",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00114-00078/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00112-00294/1",
+      "note": "A question about the length of a life leads into Psalm 39:6. The upper piece gives the first two words of the verse, the lower piece the rest. A crease crosses the break. On the reverse, too much paper is missing to read a whole line across the tear.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052050580205171",
+      "recordB": "990052046030205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R755",
+      "title": "Our guilt has reached the heavens",
+      "a": "T-S AS 112.171",
+      "b": "T-S NS 206.43",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00112-00171/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00206-00043/1",
+      "note": "What looks like a samekh on the lower piece becomes a shin when the strokes on the upper piece are in place. The next letter also has ink on both sides of the cut. On the back, the same edge divides the appeal “answer us”.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052044800205171",
+      "recordB": "990051583670205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R774",
+      "title": "Sackcloth in place of fine clothes",
+      "a": "T-S NS 195.28",
+      "b": "T-S AS 125.289",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00195-00028/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00125-00289/1",
+      "note": "The tear leaves the final letter of “and they sought” on the other fragment. Paired dots mark the ends of lines four, eight and twelve. On the back, four short lines give way to three larger crossed-out lines and a lament in smaller writing.",
+      "kind": "Prayer and poetry",
+      "recordA": "990051571030205171",
+      "recordB": "990052091730205171",
       "proposal": "Mack Grenfell",
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
@@ -3289,7 +3415,7 @@
       "b": "T-S NS 43.39",
       "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00043-00018/1",
       "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00043-00039/1",
-      "note": "A scribe listed four people called twice in Scripture. The tear divides the second Abraham. The first Abraham gives a local measure of how many letters have gone.",
+      "note": "A scribe listed four people called twice in Scripture. The tear divides the second Abraham. The first Abraham gives a local measure of how many letters have gone. Another copy could repeat the list. The retest left the row alignment open. New measurements of the lower edges favour the proposed alignment, but no crease has yet been traced across the tear. A stricter retest did not confirm this placement.",
       "kind": "Bible",
       "recordA": "990051422590205171",
       "recordB": "990051422800205171",
@@ -3558,8 +3684,7 @@
       "M006",
       "R167",
       "R241",
-      "R252",
-      "W234"
+      "R252"
     ],
     "probable": [
       "M007",
@@ -3600,6 +3725,7 @@
       "W186",
       "W1911",
       "W1913",
+      "W234",
       "W290",
       "W2973",
       "X003"

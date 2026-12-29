@@ -29,4 +29,10 @@ The register uses short research notes. These describe why a pair is worth check
 - The automatic matching on the [Friedberg Genizah Project](https://fjms.genizah.org/) site already suggests three of these pairs, with no scholar credited: S135, R521 and R535.
 - R406 adds to a join by Yaakov Sussmann. R526 and R527 add corners to a book reassembled by M. B. Lerner. R537 adds to leaves grouped by Aharon Maman. For R704, Wilhelm Klopp found the description of the copy in Yehudah Seewald’s article in *Mekhilta* (2022), pp. 169–170.
 
+- R559 joins two pieces listed separately by Shivtiel and Niessen, entries 7629 and 6387. Entry 6387 connects NS 302.28 with a different leaf, NS 302.84.
+- R571 concerns a poem whose NS 118.30 fragment has a reference to a 2003 study of al-Sinjari’s festival poetry. We have not checked the full printed edition.
+- R750 builds on the identification of Nissim b. Nahray in the notebook colophon in [Princeton 34991](https://geniza.princeton.edu/en/documents/34991/).
+- R752 builds on Baker and Polliack, entry 7089. Friedberg group 7601 includes Ar. 49.11 together with other fragments. AS 175.58 is absent from that group.
+- For R755, the [printed list of witnesses, p. 62](https://www.herzog.ac.il/wp-content/uploads/2025/11/%D7%94%D7%9B%D7%94%D7%9F-%D7%A7%D7%98%D7%A2%D7%99%D7%9D-%D7%9E%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%99%D7%95%D7%A6%D7%A8-%D7%9C%D7%99%D7%95%D7%9D-%D7%94%D7%9B%D7%99%D7%A4%D7%95%D7%A8%D7%99%D7%9D-%D7%9C%D7%A8-%D7%A9%D7%9C%D7%9E%D7%94-%D7%A1%D7%95%D7%9C%D7%99%D7%9E%D7%9F-%D7%90%D7%9C%D7%A1%D7%A0%D7%92%D7%90%D7%A8%D7%99.pdf#page=42) already identifies both fragments as copies of the poem. The editor lists NS 206.43 and AS 112.171 separately. We propose that they belong to one leaf.
+
 The three papers and data should be cited with both project creators. Please report overlooked earlier identifications using the case ID.

@@ -2,6 +2,14 @@
 
 Mack Grenfell and Wilhelm Klopp · Equal contributors
 
+## v0.3 · 29 December 2026
+
+Nine pairs added, none withdrawn. The register now contains 260 proposed pairs across 484 catalogue records in 227 groups.
+
+- R559, R570, R571, R588, R750, R752, R754, R755 and R774 join fragments of a glossary, poems, prayers and a work on dietary law. We checked photographs of all 18 pieces. All appear handwritten.
+- W234 moves from strong to open in the stricter retest. Another copy could repeat the list of names. A later check of both lower edges favours the proposed alignment, but the retest remains open. The register now marks 29 of the 46 retested pairs as unconfirmed.
+- The [source notes](SOURCES.md) credit earlier work on the new pairs, including the edition that lists both pieces of R755 separately. We updated the methods paper. The other two papers are unchanged.
+
 ## v0.2 · 29 December 2026
 
 110 pairs added. The register now has 251 pair proposals, 466 catalogue records and 218 connected groups. No pairs withdrawn.
