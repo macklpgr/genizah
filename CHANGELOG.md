@@ -2,6 +2,18 @@
 
 Mack Grenfell and Wilhelm Klopp · Equal contributors
 
+## v0.2 · 29 December 2026
+
+110 pairs added. The register now has 251 pair proposals, 466 catalogue records and 218 connected groups. No pairs withdrawn.
+
+- We looked at a photograph of both pieces in every new pair to rule out print. All are handwritten.
+- Twenty join records in the public Friedberg data touch one side of a new pair. We checked the members of each. None contains both sides.
+- Notes on 28 pairs now say that a stricter retest did not confirm the placement. Twenty-seven of them were already in v0.1.1. The results for all 46 retested pairs are in `register.json` under `retest`.
+- **S142** is held back. The two pieces overlap by up to 21.6 mm, and only a look at the paper itself can explain that.
+- Friedberg’s automatic matching already suggests S135, R521 and R535. [Sources and credits](SOURCES.md) now says so.
+
+The methods paper is updated. The other two papers are unchanged from v0.1.
+
 ## v0.1.1 · 28 December 2026
 
 Three pairs withdrawn. The register now has 141 pair proposals, 256 catalogue records and 116 connected groups.

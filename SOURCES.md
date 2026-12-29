@@ -25,5 +25,8 @@ The register uses short research notes. These describe why a pair is worth check
 - S041, S118 and S135 build on Alan Elbaum’s earlier identifications in [3609](https://geniza.princeton.edu/en/documents/3609/) and [7598](https://geniza.princeton.edu/en/documents/7598/). Wilhelm Klopp checked the month and identified a second insertion. The previously assembled groups are not claimed as our work.
 - W286, W2972, W2973, W312 and W317 were proposed by Wilhelm Klopp. Work by Mack Grenfell included page assembly, physical comparison and testing rival readings. The doubtful first transition of W312 is excluded from the supporting evidence in the Torah paper.
 - M007 extends Wilhelm Klopp’s Numbers reconstruction. R167 was also independently recovered by Wilhelm Klopp. The register credits the initial proposal separately from joint review.
+- R003 was reached independently by both of us. M005 was proposed by Wilhelm Klopp and placed by Mack Grenfell’s team. W008, W011, W032, W156, W3202 and W352 were proposed by Wilhelm Klopp.
+- The automatic matching on the [Friedberg Genizah Project](https://fjms.genizah.org/) site already suggests three of these pairs, with no scholar credited: S135, R521 and R535.
+- R406 adds to a join by Yaakov Sussmann. R526 and R527 add corners to a book reassembled by M. B. Lerner. R537 adds to leaves grouped by Aharon Maman. For R704, Wilhelm Klopp found the description of the copy in Yehudah Seewald’s article in *Mekhilta* (2022), pp. 169–170.
 
 The three papers and data should be cited with both project creators. Please report overlooked earlier identifications using the case ID.
