@@ -2,6 +2,14 @@
 
 Mack Grenfell and Wilhelm Klopp · Equal contributors
 
+## v0.4 · 30 December 2026
+
+Thirteen pairs added, none withdrawn. The register now contains 273 proposed pairs across 510 catalogue records in 240 groups.
+
+- We checked photographs of all 26 pieces in R202, R560, R567, R572, R573, R577, R582, R592, R640, R810, R832, S196 and S220. All appear handwritten. We checked the catalogue entries and earlier groups. See [sources and credits](SOURCES.md) for related work and gaps in coverage.
+- Wilhelm Klopp’s revised retest leaves two strong working placements, R241 and R252. M006, R167 and the 13 previously probable placements move to open. The register marks 42 open and two incomplete cases as unconfirmed. The methods paper now gives these results.
+- Separately, we revised R755. A repeat examination raised doubts about contact between the strokes of one letter. The reading remains a proposal.
+
 ## v0.3 · 29 December 2026
 
 Nine pairs added, none withdrawn. The register now contains 260 proposed pairs across 484 catalogue records in 227 groups.

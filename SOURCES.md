@@ -35,4 +35,12 @@ The register uses short research notes. These describe why a pair is worth check
 - R752 builds on Baker and Polliack, entry 7089. Friedberg group 7601 includes Ar. 49.11 together with other fragments. AS 175.58 is absent from that group.
 - For R755, the [printed list of witnesses, p. 62](https://www.herzog.ac.il/wp-content/uploads/2025/11/%D7%94%D7%9B%D7%94%D7%9F-%D7%A7%D7%98%D7%A2%D7%99%D7%9D-%D7%9E%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%99%D7%95%D7%A6%D7%A8-%D7%9C%D7%99%D7%95%D7%9D-%D7%94%D7%9B%D7%99%D7%A4%D7%95%D7%A8%D7%99%D7%9D-%D7%9C%D7%A8-%D7%A9%D7%9C%D7%9E%D7%94-%D7%A1%D7%95%D7%9C%D7%99%D7%9E%D7%9F-%D7%90%D7%9C%D7%A1%D7%A0%D7%92%D7%90%D7%A8%D7%99.pdf#page=42) already identifies both fragments as copies of the poem. The editor lists NS 206.43 and AS 112.171 separately. We propose that they belong to one leaf.
 
+- R560 uses leaf 2 of NS 33.54. Brody, *A Hand-list of Rabbinic Manuscripts* I, p. 71, no. 1283, identifies NS 176.30 as Rashi on Genesis 10–11.
+- R572 has a reference under NS 141.75 to a 1974 study of the Yom Kippur Avodah, pp. 44 and 159. We have not checked those printed pages.
+- R577 builds on [Joseph Yahalom’s list of witnesses](https://files.ybz.org.il/periodicals/Cathedra/11/Article_11.2.pdf#page=22), which identifies NS 92.71. We found no entry there for NS 276.48b. We have not checked every later edition.
+- R810 connects Lutzki 1102, fol. 79 in New York with T-S A 21.94 in Cambridge. Klein, entry 3, and Davis I, entry 644, describe the Cambridge piece. Davis records its diagonal pen stroke.
+- R832 draws on Shivtiel and Niessen, entries 2980 and 7572, pp. 195 and 494. The entries identify the text on each fragment separately.
+- S196 builds on [Amir Ashur and Oded Zinger’s grouping](https://geniza.princeton.edu/en/documents/2420/) of ENA NS 16.19 with ENA 2727.33 and 2727.34. Our proposed connection is with [ENA 2736.1](https://geniza.princeton.edu/en/documents/6670/).
+- S220 compares Princeton [8097](https://geniza.princeton.edu/en/documents/8097/) and [7935](https://geniza.princeton.edu/en/documents/7935/). Gershon Weiss transcribed the strip in document 149. The photograph places it at T-S 10 J 28.15.
+
 The three papers and data should be cited with both project creators. Please report overlooked earlier identifications using the case ID.
