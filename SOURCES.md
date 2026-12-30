@@ -51,4 +51,7 @@ The register uses short research notes. These describe why a pair is worth check
 - W50701 builds on Oded Zinger’s identification of NS 184.51 with NS 224.13 and NS 224.14 in [Princeton 4228](https://geniza.princeton.edu/en/documents/4228/). Wilhelm Klopp and his Claude assistant Chad proposed adding NS 224.42, [Princeton 24048](https://geniza.princeton.edu/en/documents/24048/). Mack Grenfell checked the photographs and earlier grouping.
 - A later check of R557 supported three rows on the front. The reverse remains untested in that check. For R389 a photograph scale error invalidated an unfavourable ranking. Possible overlap and a second copy still need checking.
 
+- R663 compares T-S AS 123.119 with T-S AS 118.263. Both have general poetry descriptions. A reference in [Paʿamim 162, p. 39](https://files.ybz.org.il/periodicals/peamim/162/Pe%27amim_162.2.pdf#page=29) concerns T-S **NS** 123.119, a different series. NS 109.19 and AS 197.558 preserve parallel texts.
+- R665 compares ENA NS 77.601 with ENA 2857.14. The Jewish Theological Seminary catalogue lists a Haggadah among the contents of ENA 2857. A reference to the Palestinian Targum in the same record gives no connection to the small fragment. EVR ARAB I 2939 and T-S NS 294.164 preserve parallel readings.
+
 The three papers and data should be cited with both project creators. Please report overlooked earlier identifications using the case ID.

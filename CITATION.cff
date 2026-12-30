@@ -8,7 +8,7 @@ authors:
   - family-names: Klopp
     given-names: Wilhelm
 date-released: 2026-12-30
-version: "0.5"
+version: "0.6"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25730895"

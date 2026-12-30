@@ -2,6 +2,14 @@
 
 Mack Grenfell and Wilhelm Klopp · Equal contributors
 
+## v0.6 · 30 December 2026
+
+We added two pairs and withdrew none. The register now contains 300 proposed pairs across 559 catalogue records in 262 groups.
+
+- R663 joins two strips of a penitential prayer. R665 joins two fragments of the Four Children passage in a Passover Haggadah. Both faces of all four fragments appear handwritten. No earlier record found for either pairing in the sources checked.
+- We retained the 44 unconfirmed notes and the original reader decisions. The separate exercise with two readers now covers 20 pairs. We corrected examples of split words in R205 and R227 and recorded remaining doubts about the fit of several pieces.
+- A third piece in R650 strengthens R645. The three pieces in R634 and R652 also fit together. We count no extra pair for either reconstruction.
+
 ## v0.5 · 30 December 2026
 
 We added 25 pairs and withdrew none. The register now contains 298 proposed pairs across 555 catalogue records in 260 groups.
