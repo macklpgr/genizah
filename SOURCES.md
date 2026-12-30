@@ -43,4 +43,12 @@ The register uses short research notes. These describe why a pair is worth check
 - S196 builds on [Amir Ashur and Oded Zinger’s grouping](https://geniza.princeton.edu/en/documents/2420/) of ENA NS 16.19 with ENA 2727.33 and 2727.34. Our proposed connection is with [ENA 2736.1](https://geniza.princeton.edu/en/documents/6670/).
 - S220 compares Princeton [8097](https://geniza.princeton.edu/en/documents/8097/) and [7935](https://geniza.princeton.edu/en/documents/7935/). Gershon Weiss transcribed the strip in document 149. The photograph places it at T-S 10 J 28.15.
 
+- R205 compares two fragments listed separately in the Cambridge Bible catalogue, pp. 260 and 302.
+- R598 adds NS 185.12 to a leaf of NS 190.16. Shivtiel and Niessen describe NS 190.16 with NS 186.10 and NS 188.17.
+- R644 and R647 place two corners on NS 289.151. Wilhelm Klopp and his Claude assistant Chad spotted a possible reading of האדם across the outer pieces. Small adjustments were needed to reduce overlap. We count two associations.
+- R666 uses the second leaf of B 11.30. Klein lists the pieces separately on pp. 20 and 90.
+- R816 compares AS 72.44 with AS 158.4. Cambridge identifies both as Saadya’s translation. Its group for AS 72.44 already includes AS 72.29 and AS 72.67.
+- W50701 builds on Oded Zinger’s identification of NS 184.51 with NS 224.13 and NS 224.14 in [Princeton 4228](https://geniza.princeton.edu/en/documents/4228/). Wilhelm Klopp and his Claude assistant Chad proposed adding NS 224.42, [Princeton 24048](https://geniza.princeton.edu/en/documents/24048/). Mack Grenfell checked the photographs and earlier grouping.
+- A later check of R557 supported three rows on the front. The reverse remains untested in that check. For R389 a photograph scale error invalidated an unfavourable ranking. Possible overlap and a second copy still need checking.
+
 The three papers and data should be cited with both project creators. Please report overlooked earlier identifications using the case ID.

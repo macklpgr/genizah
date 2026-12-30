@@ -2,6 +2,15 @@
 
 Mack Grenfell and Wilhelm Klopp · Equal contributors
 
+## v0.5 · 30 December 2026
+
+We added 25 pairs and withdrew none. The register now contains 298 proposed pairs across 555 catalogue records in 260 groups.
+
+- We checked photographs of both pieces in each addition. All appear handwritten. No earlier record found for these exact pairings in the sources checked. See [sources and credits](SOURCES.md) for earlier work.
+- The additions are R205, R206, R227, R575, R590, R597, R598, R634, R636, R641, R644, R645, R646, R647, R650, R652, R657, R666, R816, R830, R868, R882, R883, R884 and W50701.
+- We kept all 44 unconfirmed notes. We added separate reader results for a draw of 20 pairs and follow-up work on nine others. The revised rule was chosen after the initial results were known.
+- The methods paper now distinguishes the two tests. The README records an excluded repeat review and a second blind benchmark.
+
 ## v0.4 · 30 December 2026
 
 Thirteen pairs added, none withdrawn. The register now contains 273 proposed pairs across 510 catalogue records in 240 groups.
@@ -25,7 +34,7 @@ Nine pairs added, none withdrawn. The register now contains 260 proposed pairs a
 - We looked at a photograph of both pieces in every new pair to rule out print. All are handwritten.
 - Twenty join records in the public Friedberg data touch one side of a new pair. We checked the members of each. None contains both sides.
 - Notes on 28 pairs now say that a stricter retest did not confirm the placement. Twenty-seven of them were already in v0.1.1. The results for all 46 retested pairs are in `register.json` under `retest`.
-- **S142** is held back. The two pieces overlap by up to 21.6 mm, and only a look at the paper itself can explain that.
+- One pair is held back. The two pieces overlap by up to 21.6 mm, and only a look at the paper itself can explain that.
 - Friedberg’s automatic matching already suggests S135, R521 and R535. [Sources and credits](SOURCES.md) now says so.
 
 The methods paper is updated. The other two papers are unchanged from v0.1.

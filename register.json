@@ -1,10 +1,10 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "date": "30 December 2026",
   "creators": "Mack Grenfell and Wilhelm Klopp",
-  "groups": 240,
-  "records": 510,
-  "links": 270,
+  "groups": 260,
+  "records": 555,
+  "links": 295,
   "rows": [
     {
       "id": "S001",
@@ -315,6 +315,34 @@
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
     {
+      "id": "R205",
+      "title": "The widow’s last vessel of oil",
+      "a": "T-S AS 54.107",
+      "b": "T-S AS 56.82",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00054-00107/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00056-00082/1",
+      "note": "Eight lines of the two stories align. The strip supplies the beginning of the line about the oil on one face and a line ending on the other. The scribe marks pauses with two short strokes.",
+      "kind": "Bible",
+      "recordA": "990051870180205171",
+      "recordB": "990051876770205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R206",
+      "title": "The kings who ruled in Edom",
+      "a": "T-S NS 76.58",
+      "b": "T-S NS 77.24",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00076-00058/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00077-00024/1",
+      "note": "The same root breaks in two different places on successive lines. On the back the tear divides “he built” and “his name”. The vowels sit well below the letters on both pieces.",
+      "kind": "Bible",
+      "recordA": "990051442630205171",
+      "recordB": "990051442980205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
       "id": "R213",
       "title": "The golden calf, in three columns",
       "a": "T-S AS 26.269",
@@ -339,6 +367,20 @@
       "kind": "Bible",
       "recordA": "990051268050205171",
       "recordB": "990051660290205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R227",
+      "title": "Birds across the sky",
+      "a": "T-S NS 290.66",
+      "b": "T-S AS 27.122",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00290-00066/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00027-00122/1",
+      "note": "A word for “living creature” splits across the tear. The next line leaves just “the earth” on one piece. On the back a verb at the edge completes the blessing of the birds.",
+      "kind": "Bible",
+      "recordA": "990051677020205171",
+      "recordB": "990051820470205171",
       "proposal": "Mack Grenfell",
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
@@ -433,7 +475,7 @@
       "b": "T-S AS 69.204",
       "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-B-00010-00015/1",
       "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00069-00204/1",
-      "note": "The sloping arm restores both the word for prayer and the word for strife. The broken Aramaic plurals on the other face sit at the same pitch, about 7.5 mm. A stricter retest did not confirm this placement.",
+      "note": "The sloping arm restores both the word for prayer and the word for strife. The broken Aramaic plurals on the other face sit at the same pitch, about 7.5 mm. A stricter retest did not confirm this placement. Two later readers placed it within 1 mm of each other but described the direction differently. The pair failed that test. A later rule counted two positive votes as a likely match.",
       "kind": "Bible",
       "recordA": "990051145910205171",
       "recordB": "990051916110205171",
@@ -657,7 +699,7 @@
       "b": "T-S NS 303.76",
       "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AR-00001-C-00027/1",
       "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00303-00076/1",
-      "note": "The big leaf has lost one corner and the scrap fills it. Its rows are 1.85 times further apart in the photograph and its ruler is 1.8 times longer, so the writing has one size. The tear divides “all”, “hardships” and the name of God.",
+      "note": "The big leaf has lost one corner and the scrap fills it. Its rows are 1.85 times further apart in the photograph and its ruler is 1.8 times longer, so the writing has one size. The tear divides “all”, “hardships” and the name of God. Two readers placed it within 2 mm of each other but described the direction differently. The pair failed that test. A later rule counted two positive votes as a likely match.",
       "kind": "Bible",
       "recordA": "990051255590205171",
       "recordB": "990051695680205171",
@@ -2079,6 +2121,20 @@
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
     {
+      "id": "R575",
+      "title": "Your Sabbath and mine",
+      "a": "ENA 3701.3",
+      "b": "ENA NS 76.116",
+      "urlA": "https://www.nli.org.il/en/manuscripts/NNL_ALEPH990053298030205171/NLI",
+      "urlB": "https://www.nli.org.il/en/manuscripts/NNL_ALEPH990053064560205171/NLI",
+      "note": "The gap divides “your Sabbath” in an agreement between priests. Turn the pieces over for the king’s horses. Use only the fragment marked .116, at lower left in the first photograph of the mount.",
+      "kind": "Commentary and other works",
+      "recordA": "990053298030205171",
+      "recordB": "990053064560205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
       "id": "R577",
       "title": "When the sun and moon go dark",
       "a": "T-S NS 92.71",
@@ -2135,6 +2191,20 @@
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
     {
+      "id": "R590",
+      "title": "Aaron’s twelve stones",
+      "a": "T-S AS 206.200",
+      "b": "T-S AS 143.175",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00206-00200/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00143-00175/1",
+      "note": "The quotation gives way to commentary at the same height on both pieces. The strip has a blank right margin that switches to the left on the back.",
+      "kind": "Commentary and other works",
+      "recordA": "990052382140205171",
+      "recordB": "990052139350205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
       "id": "R592",
       "title": "A priest’s gifts and the salt of the covenant",
       "a": "T-S AS 136.331",
@@ -2159,6 +2229,34 @@
       "kind": "Commentary and other works",
       "recordA": "990051560890205171",
       "recordB": "990051561160205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R597",
+      "title": "Adam names the animals",
+      "a": "T-S AS 154.179",
+      "b": "T-S NS 185.35",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00154-00179/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00185-00035/1",
+      "note": "Adam’s name begins at the point of the larger piece and ends on the corner. The wide top margins align. On the back the corner supplies the start of a passage about coverings.",
+      "kind": "Commentary and other works",
+      "recordA": "990052178320205171",
+      "recordB": "990051095670205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R598",
+      "title": "The sword outside and hunger indoors",
+      "a": "T-S NS 190.16",
+      "b": "T-S NS 185.12",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00190-00016/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00185-00012/1",
+      "note": "The corner fits a wedge on both faces. The break divides a preposition, then separates a prefix from the word for sin. Only the first letter of “hunger” remains at the foot of the larger piece.",
+      "kind": "Commentary and other works",
+      "recordA": "990051564330205171",
+      "recordB": "990051562680205171",
       "proposal": "Mack Grenfell",
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
@@ -2317,6 +2415,20 @@
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
     {
+      "id": "R634",
+      "title": "May David’s horn spring up",
+      "a": "T-S AS 110.257",
+      "b": "T-S NS 230.39",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00110-00257/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00230-00039/1",
+      "note": "The strip projects furthest at the line about smoke, just where the larger piece has lost most paper. One row higher the break falls inside the word for injustice.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052036110205171",
+      "recordB": "990051601400205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
       "id": "R635",
       "title": "Fire and sword in a lament",
       "a": "T-S AS 131.46",
@@ -2327,6 +2439,20 @@
       "kind": "Prayer and poetry",
       "recordA": "990052106800205171",
       "recordB": "990052106900205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R636",
+      "title": "Our portion and our inheritance",
+      "a": "T-S NS 195.67",
+      "b": "T-S NS 195.69",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00195-00067/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00195-00069/1",
+      "note": "A tall letter at the edge leads into the verb for praise. Three rows below it the word for “our inheritance” divides between the pieces. The margins change sides together.",
+      "kind": "Prayer and poetry",
+      "recordA": "990051571410205171",
+      "recordB": "990051571430205171",
       "proposal": "Mack Grenfell",
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
@@ -2359,6 +2485,104 @@
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
     {
+      "id": "R641",
+      "title": "A lament for the tribes",
+      "a": "T-S NS 205.22",
+      "b": "T-S NS 138.48",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00205-00022/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00138-00048/1",
+      "note": "Thirst rhymes with Reuben before the poem turns to Simeon. On the back, one long final nun completes the word for “in the wilderness”.",
+      "kind": "Prayer and poetry",
+      "recordA": "990051581860205171",
+      "recordB": "990051505590205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R644",
+      "title": "Dust, ashes and a worm",
+      "a": "T-S NS 289.150",
+      "b": "T-S NS 289.151",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00289-00150/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00289-00151/1",
+      "note": "The word for worm breaks after its first letter. The same corner completes a phrase on the back, two lines above a deletion. R647 places another piece on this leaf.",
+      "kind": "Prayer and poetry",
+      "recordA": "990051675790205171",
+      "recordB": "990051675800205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R645",
+      "title": "Who gets the firstfruits?",
+      "a": "T-S AS 93.327",
+      "b": "T-S AS 74.182",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00093-00327/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00074-00182/1",
+      "note": "“To the priest” appears three times close to the break. Both pieces use dots to set off quotations. A strip is missing. Two readers favoured the join but placed it 10 mm apart, beyond the 8 mm limit. A later rule counted their two votes as enough for a likely match.",
+      "kind": "Commentary and other works",
+      "recordA": "990051986140205171",
+      "recordB": "990051927900205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R646",
+      "title": "Two walls to guard the tongue",
+      "a": "T-S AS 73.40",
+      "b": "T-S AS 73.241",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00073-00040/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00073-00241/1",
+      "note": "The commentary names the teeth and lips as guards around the tongue. On the back, the courts, songs and digging of the shafts place three successive lines. R640 proposes another corner of this sheet.",
+      "kind": "Commentary and other works",
+      "recordA": "990051923840205171",
+      "recordB": "990051925850205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R647",
+      "title": "Permission to pour out a prayer",
+      "a": "T-S AS 119.76",
+      "b": "T-S NS 289.151",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00119-00076/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00289-00151/1",
+      "note": "The prayer supplies the object of “to pour out” across the gap. Both pieces preserve a broad blank foot and lines about 8.5 mm apart. See R644 for the other corner.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052070250205171",
+      "recordB": "990051675800205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R650",
+      "title": "Can the priests take their gifts by force?",
+      "a": "T-S AS 74.182",
+      "b": "T-S AS 93.256",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00074-00182/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00093-00256/1",
+      "note": "A word for “many” breaks in the middle. On the back the strip supplies the missing subject of the line about bare heads in R645. The paper darkens irregularly towards the foot.",
+      "kind": "Commentary and other works",
+      "recordA": "990051927900205171",
+      "recordB": "990051985430205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R652",
+      "title": "A single company at prayer",
+      "a": "T-S AS 103.265",
+      "b": "T-S NS 230.39",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00103-00265/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00230-00039/1",
+      "note": "The long tip carries nearly the whole second line on both sides. In the row above, the last letter of “the deeds” stays on the larger piece.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052016500205171",
+      "recordB": "990051601400205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
       "id": "R653",
       "title": "The birth of Zerah and the sale of Joseph",
       "a": "T-S AS 54.111",
@@ -2383,6 +2607,34 @@
       "kind": "Bible",
       "recordA": "990051917070205171",
       "recordB": "990051914310205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R657",
+      "title": "The two tablets were alike",
+      "a": "T-S AS 91.282",
+      "b": "T-S AS 121.84",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00091-00282/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00121-00084/1",
+      "note": "Both pieces keep a deep top margin. A broad notch cuts furthest into the second row. On the back it takes out the middle of “great mourning”.",
+      "kind": "Commentary and other works",
+      "recordA": "990051975600205171",
+      "recordB": "990052076410205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R666",
+      "title": "The kings of Edom and Joseph’s sheaves",
+      "a": "T-S AS 69.89",
+      "b": "T-S B 11.30, leaf 2",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00069-00089/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-B-00011-00030/3",
+      "note": "The corner repeats a name from the line above it on the large leaf. The lines stay about 3 mm apart as the margin switches sides. Use the third and fourth images of B 11.30.",
+      "kind": "Commentary and other works",
+      "recordA": "990051914960205171",
+      "recordB": "990051146220205171",
       "proposal": "Mack Grenfell",
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
@@ -2667,6 +2919,34 @@
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
     {
+      "id": "R816",
+      "title": "Water on one side, oil on the other",
+      "a": "T-S AS 72.44",
+      "b": "T-S AS 158.4",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00072-00044/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00158-00004/1",
+      "note": "The translator sets Hebrew cues between pairs of dots. The top margins and eight widely spaced rows agree. A later check located split words on both faces.",
+      "kind": "Commentary and other works",
+      "recordA": "990051922510205171",
+      "recordB": "990052196400205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R830",
+      "title": "Hagar in the wilderness",
+      "a": "T-S AS 156.256",
+      "b": "T-S AS 156.74",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00156-00256/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00156-00074/1",
+      "note": "“And she took” leads directly into its Arabic translation. On the back the angel’s instructions and promises cross the same division three times.",
+      "kind": "Commentary and other works",
+      "recordA": "990052188840205171",
+      "recordB": "990052187020205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
       "id": "R832",
       "title": "The right to redeem the Levites’ towns",
       "a": "T-S NS 189.16",
@@ -2677,6 +2957,62 @@
       "kind": "Commentary and other works",
       "recordA": "990051095980205171",
       "recordB": "990051711150205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R868",
+      "title": "How much of the lampstand was gold?",
+      "a": "T-S AS 80.48",
+      "b": "T-S NS 258.77",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00080-00048/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00258-00077/1",
+      "note": "Two consecutive rows divide the measures and ornaments of the lampstand. “And this is” leads into the isolated word “its form”. Both pieces have a deep blank foot.",
+      "kind": "Commentary and other works",
+      "recordA": "990051941910205171",
+      "recordB": "990051100520205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R882",
+      "title": "The songs of Adam and Abraham",
+      "a": "T-S AS 116.375",
+      "b": "T-S AS 116.385",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00116-00375/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00116-00385/1",
+      "note": "Abraham’s name breaks across the tear just before he speaks of raising his hand. Five lines continue on the other face, though the words predicted by two later readers were absent.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052059730205171",
+      "recordB": "990052059830205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R883",
+      "title": "When the lamp of my soul goes out",
+      "a": "T-S AS 116.335",
+      "b": "T-S AS 133.133",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00116-00335/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00133-00133/1",
+      "note": "The broad end of a triangle completes the line about the body. Its tip carries part of “justice”, followed on the large piece by “love kindness”.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052059330205171",
+      "recordB": "990052112360205171",
+      "proposal": "Mack Grenfell",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "R884",
+      "title": "Amalek, the red cow and the new month",
+      "a": "T-S AS 111.87",
+      "b": "T-S AS 111.330",
+      "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00111-00087/1",
+      "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00111-00330/1",
+      "note": "The end of “cow” leads into “red” on the projecting edge of .330. Turn both pieces over and the rules about the vineyard and grafting meet.",
+      "kind": "Prayer and poetry",
+      "recordA": "990052039560205171",
+      "recordB": "990052041980205171",
       "proposal": "Mack Grenfell",
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
@@ -3387,7 +3723,7 @@
       "b": "T-S AS 49.143",
       "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00049-00160/1",
       "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00049-00143/1",
-      "note": "One line of writing is torn along its length on each face, with the tops of the letters above and the feet below. A small point on the upper piece drops into the notch in the middle of the lower one, on both faces.",
+      "note": "One line of writing is torn along its length on each face, with the tops of the letters above and the feet below. A small point on the upper piece drops into the notch in the middle of the lower one, on both faces. A label remained visible, few lines crossed the tear and one back lacked a transcription. The pair failed that test. A later rule counted two positive votes as a likely match.",
       "kind": "Bible",
       "recordA": "990051860100205171",
       "recordB": "990051859930205171",
@@ -3723,7 +4059,7 @@
       "b": "T-S AS 69.41",
       "urlA": "https://cudl.lib.cam.ac.uk/view/MS-TS-B-00011-00018/1",
       "urlB": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00069-00041/1",
-      "note": "A sentence about the houses in Egypt crosses the first turn. The return falls between a small Hebrew cue and its larger Aramaic translation. Both leaves have ten rows.",
+      "note": "A sentence about the houses in Egypt crosses the first turn. The return falls between a small Hebrew cue and its larger Aramaic translation. Both leaves have ten rows. Two readers placed AS 69.41 inside B 11.18. This supports the page order. The pair failed a test for a single leaf.",
       "kind": "Prayer and poetry",
       "recordA": "990051146100205171",
       "recordB": "990051914480205171",
@@ -3741,6 +4077,20 @@
       "kind": "Bible",
       "recordA": "990051891780205171",
       "recordB": "990051922710205171",
+      "proposal": "Wilhelm Klopp",
+      "creators": "Mack Grenfell and Wilhelm Klopp"
+    },
+    {
+      "id": "W50701",
+      "title": "Five dinars for the ambergris",
+      "a": "T-S NS 184.51",
+      "b": "T-S NS 224.42",
+      "urlA": "https://geniza.princeton.edu/en/documents/4228/",
+      "urlB": "https://geniza.princeton.edu/en/documents/24048/",
+      "note": "The tops of letters in the last broken line on NS 184.51 sit above their lower halves on NS 224.42. Both backs are blank. The proposed addition extends Oded Zinger’s group of three pieces.",
+      "kind": "Letters and records",
+      "recordA": "990051562100205171",
+      "recordB": "990051594080205171",
       "proposal": "Wilhelm Klopp",
       "creators": "Mack Grenfell and Wilhelm Klopp"
     },
@@ -3915,5 +4265,61 @@
       "R653",
       "R656"
     ]
+  },
+  "reader_check": {
+    "sample_version": "0.2",
+    "passed_both_faces": [
+      "R353",
+      "R155",
+      "R512",
+      "R531",
+      "R391",
+      "R708",
+      "R403",
+      "R374",
+      "R399"
+    ],
+    "passed_front_only": [
+      "M004",
+      "S085"
+    ],
+    "did_not_pass": [
+      "R267",
+      "W032",
+      "R336",
+      "W344"
+    ],
+    "untested": [
+      "R690",
+      "S111",
+      "R696",
+      "S052",
+      "S051"
+    ],
+    "later_reassessment_likely": [
+      "R267",
+      "W032",
+      "R336"
+    ],
+    "outside_sample": {
+      "passed": [
+        "R373",
+        "R816",
+        "R882"
+      ],
+      "did_not_pass": [
+        "R645"
+      ],
+      "later_reassessment_likely": [
+        "R645"
+      ],
+      "two_positive_readings": [
+        "R644",
+        "R646",
+        "R647",
+        "R883",
+        "R884"
+      ]
+    }
   }
 }
