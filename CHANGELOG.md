@@ -2,6 +2,15 @@
 
 Mack Grenfell and Wilhelm Klopp · Equal contributors
 
+## v0.7 · 31 December 2026
+
+We added 256 proposals and withdrew two. The register now contains 554 pairs across 1,052 catalogue records in 502 groups.
+
+- An earlier transcription record grouped the pieces in R111. Another listed the two in R868 among five fragments. We withdrew both proposals and kept the reasons in the JSON.
+- W54001 suggests a continuation of the note about a book on Rhodes. W552300 connects two parts of a discussion of the four cups of wine at Passover. Both teams independently proposed the latter pairing.
+- The 44 unconfirmed notes from the stricter retest remain in place. A separate review supported 20 placements after the readers checked other leaves. R312 remains unconfirmed in that review. R518 and R592 were inconclusive.
+- We updated the methods paper. The two case studies are unchanged. The proposals await specialist review.
+
 ## v0.6 · 30 December 2026
 
 We added two pairs and withdrew none. The register now contains 300 proposed pairs across 559 catalogue records in 262 groups.

@@ -1,14 +1,14 @@
 # Putting the Cairo Genizah back together
 
-**Mack Grenfell and Wilhelm Klopp** · Equal contributors · 30 December 2026 · v0.6
+**Mack Grenfell and Wilhelm Klopp** · Equal contributors · 31 December 2026 · v0.7
 
-[Explore the register](https://mackgrenfell.com/genizah) · [Download CSV](https://raw.githubusercontent.com/macklpgr/genizah/v0.6/register.csv) · [Read the JSON](register.json) · [Suggest a correction](https://github.com/macklpgr/genizah/issues)
+[Explore the register](https://mackgrenfell.com/genizah) · [Download CSV](https://raw.githubusercontent.com/macklpgr/genizah/v0.7/register.csv) · [Read the JSON](register.json) · [Suggest a correction](https://github.com/macklpgr/genizah/issues)
 
 A physician in Fusṭāṭ was accused of taking timber. In one proposed reconstruction, the men’s names survive in Cambridge and their fathers’ names in Oxford. Two words break in the middle. Try [putting the lines back together](https://mackgrenfell.com/genizah) or compare [Cambridge](https://geniza.princeton.edu/en/documents/7600/) with [Oxford](https://geniza.princeton.edu/en/documents/2473/).
 
-This release contains **300 proposed pairs** connecting **559 catalogue records in 262 groups**. The smallest set of links connecting each group contains 297 edges in total. A link can be part of a torn sheet, a shared leaf with missing material or a page sequence within a book. Some pairs add to groups already identified by other researchers. We make no blanket claim of priority or external confirmation.
+This release contains **554 proposed pairs** connecting **1,052 catalogue records in 502 groups**. The smallest set of links connecting each group contains 550 edges in total. A link can be part of a torn sheet, a shared leaf with missing material or a page sequence within a book. Some pairs add to groups already identified by other researchers. We make no blanket claim of priority or external confirmation.
 
-Version 0.6 adds [a penitential prayer](https://mackgrenfell.com/genizah#R663) and [a Passover Haggadah](https://mackgrenfell.com/genizah#R665). Version 0.1.1 withdrew three that join pieces of a printed page. The [change log](CHANGELOG.md) gives the reasons, and `register.json` keeps withdrawn pairs in a separate list.
+Version 0.7 adds 256 proposals and withdraws R111 and R868. Earlier Genuzot transcription records already list the two fragments in each pair together. In [W54001](https://mackgrenfell.com/genizah#W54001), a discussion of a pit and a disputed debt helps place a strip beside a note about a book on Rhodes. Version 0.1.1 withdrew three that join pieces of a printed page. The [change log](CHANGELOG.md) gives the reasons, and `register.json` keeps withdrawn pairs in a separate list.
 
 ## How sure are we?
 
@@ -16,7 +16,9 @@ Wilhelm Klopp’s team put 46 of these pairs through a stricter retest. In most 
 
 In a separate draw of 20 pairs from v0.2, readers could test 15. Eleven passed the original rule, two on the front alone. The team then revised the rule to accept two positive votes. That brought the number judged likely to 14. W344 appears to show two sheets nested in a book, as the proposed page order suggests. The five untested pairs lacked photographs for this exercise. See `reader_check` for the original decisions and the later reassessment. Neither test gives an error rate for the register.
 
-In another exercise two AI readers from Wilhelm Klopp’s team independently supported the same 20 proposals. They saw the face used in each reading, with the shelfmarks and our interpretations hidden. The controls were easy to distinguish. Some placements still show narrow overlaps. We list these results separately in `reader_check.outside_sample.two_positive_readings`. Neither of the two new pairs was in that exercise.
+In another exercise two AI readers from Wilhelm Klopp’s team independently supported the same 21 proposals. They saw the face used in each reading, with the shelfmarks and our interpretations hidden. The controls were easy to distinguish. Some placements still show narrow overlaps. We list these results separately in `reader_check.outside_sample.two_positive_readings`. R663 is the latest addition. We retain the historical reader votes for R868 even though an earlier record prompted its withdrawal.
+
+In a separate blind review of 245 research candidates, including unpublished material, an AI reader supported 216, left 26 unconfirmed and could not decide on three. The reader accepted 27 of 36 recorded pairs and none of 65 constructed alternatives. For 22 unconfirmed pairs, a shelfmark covered several leaves. Checking the other leaves supported 20 placements. W286 and W312, like W344, concern page order or nesting. R312 remains unconfirmed. The readings of R518 and R592 were inconclusive. We keep this exercise separate from the stricter retest above.
 
 A reviewer repeating S220 reported seeing an earlier discussion of the match. We excluded that repeat and had 19 cases reviewed afresh in isolated sessions. All 19 received positive readings. We retain a separate objection about the gap in R755.
 
@@ -32,7 +34,7 @@ All three are AI-assisted working papers awaiting specialist review. Each PDF ha
 
 Each row gives a stable project ID, title, two shelfmarks, links to the holding library or catalogue, an evidence note, a broad subject, two National Library of Israel record identifiers, the initial proposal credit and both project creators. Treat the 18-digit record identifiers as **text** when importing the CSV. Spreadsheet number formats can silently round them. A and B follow the displayed order, independent of reading direction. The proposal field records who first suggested the association within this project. It does not describe all the people who worked on a case or earlier scholarly priority.
 
-We took two snapshots on 28 December 2026, with 141 pairs at 14:14 UTC and 110 more at 22:37 UTC. We added nine from a snapshot on 29 December at 17:36 UTC and 13 more on 30 December at 11:31 UTC. Another 25 followed by 16:35 UTC that day. Two more brought the public register to 300 at the close of the search at 18:22 UTC. We left out one contribution pending clearance and one pair whose paper overlap needs a physical check. Our AI-assisted search used machine transcriptions and public catalogues, then compared photographs and alternative explanations. The register is a selection, with no fixed sampling probability. We have not distributed any scans, bulk transcriptions, access credentials or private research correspondence.
+We took two snapshots on 28 December 2026, with 141 pairs at 14:14 UTC and 110 more at 22:37 UTC. We added nine from a snapshot on 29 December at 17:36 UTC and 13 more on 30 December at 11:31 UTC. Another 25 followed by 16:35 UTC that day. Two more brought the public register to 300 at the close of the search at 18:22 UTC. The latest snapshot dates to 31 December at 17:29 UTC. We left out one contribution pending clearance and one pair whose paper overlap needs a physical check. Our AI-assisted search used machine transcriptions and public catalogues, then compared photographs and alternative explanations. The register is a selection, with no fixed sampling probability. We have not distributed any scans, bulk transcriptions, access credentials or private research correspondence.
 
 ## Checking the results
 
@@ -40,7 +42,7 @@ Run `python3 verify.py` with Python 3.9 or later to compare the two formats, val
 
 ## Citation and corrections
 
-Grenfell, Mack and Wilhelm Klopp (2026). *Putting the Cairo Genizah back together*. [Version 0.6](https://github.com/macklpgr/genizah/releases/tag/v0.6). The [Zenodo archive](https://doi.org/10.5281/zenodo.25730895) is updated separately. Check the version number before citing an archive DOI.
+Grenfell, Mack and Wilhelm Klopp (2026). *Putting the Cairo Genizah back together*. [Version 0.7](https://github.com/macklpgr/genizah/releases/tag/v0.7). The [Zenodo archive](https://doi.org/10.5281/zenodo.25730895) is updated separately. Check the version number before citing an archive DOI.
 
 Please include the case ID and both shelfmarks in an issue, with a reference or observable reason for the correction. Cite the version you used. A later release may amend or withdraw a case, with the reason recorded in [the change log](CHANGELOG.md).
 

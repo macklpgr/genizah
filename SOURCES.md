@@ -54,4 +54,35 @@ The register uses short research notes. These describe why a pair is worth check
 - R663 compares T-S AS 123.119 with T-S AS 118.263. Both have general poetry descriptions. A reference in [Paʿamim 162, p. 39](https://files.ybz.org.il/periodicals/peamim/162/Pe%27amim_162.2.pdf#page=29) concerns T-S **NS** 123.119, a different series. NS 109.19 and AS 197.558 preserve parallel texts.
 - R665 compares ENA NS 77.601 with ENA 2857.14. The Jewish Theological Seminary catalogue lists a Haggadah among the contents of ENA 2857. A reference to the Palestinian Targum in the same record gives no connection to the small fragment. EVR ARAB I 2939 and T-S NS 294.164 preserve parallel readings.
 
+## Checks for v0.7
+
+Mack Grenfell and Wilhelm Klopp share equal project credit. The W proposals in this batch came from Wilhelm Klopp’s work with his AI assistant Chad. Both teams found W552300 independently. The R proposals came from Mack Grenfell’s search. Both teams checked the evidence. The comparison with Genuzot transcription groups that prompted the two withdrawals came from Wilhelm Klopp’s team. A shared record establishes an earlier grouping even if the transcription itself belongs to another text.
+
+For the 256 additions, no earlier record found for the exact pair in the material checked. Coverage varies. Some descriptions cover a whole box, some editions were unavailable and many fragments have no indexed transcription group. We checked photographs of both pieces for handwriting. A catalogue table calls NS 86.88 printed, but the letter forms and long pen strokes in W602445 suggest otherwise.
+
+- W54001 builds on the [known dated leaf](https://geniza.princeton.edu/en/documents/25868/). [Gil, no. 549](https://geniza.princeton.edu/en/documents/1454/) already supplies the end of the priestly title. The continuation of the buyer’s line remains tentative.
+- For W589360, Brody no. 1380 groups NS 177.68 with NS 177.69. The proposal here concerns AS 89.211.
+- W589388 builds on identifications of Ibn Shuaib’s sermons and Ezra Chwat’s links to pieces in Oxford and Manchester. Brody no. 2910 suggests a further association with NS 259.99.
+- For W608448, the earlier association of H3.6 with ENA 2672.19 is credited to Yahalom’s 1997 catalogue. We could not check all editions for NS 272.56.
+
+One or both fragments in the following proposals belong to earlier groups. The numbers refer to the [Geniza Fragments Status joins index](https://kashi-noam.github.io/geniza-fragments-status/#joins) as consulted on 31 December. None of these groups contains both pieces of the proposed pair.
+
+- R1002 · 7866
+- R1029 · 7239
+- R915 · 3473, 3632, 3633, 3634
+- R922 · 8881
+- R996 · 8815, 8816
+- W53346 · 5708
+- W53877 · 8870
+- W543153 · 7451
+- W544191 · 1647, 2918
+- W545214 · 5293
+- W552290 · 8894
+- W552301 · 3384, 3386
+- W552306 · 197
+- W552315 · 11521
+- W589363 · 7436
+- W589388 · 10837, 10838, 10839
+- W608448 · 5291
+
 The three papers and data should be cited with both project creators. Please report overlooked earlier identifications using the case ID.
