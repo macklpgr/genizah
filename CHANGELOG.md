@@ -2,6 +2,15 @@
 
 Mack Grenfell and Wilhelm Klopp · Equal contributors
 
+## v0.8 · 1 January 2027
+
+We added 71 pairs and withdrew none. The register now contains 625 proposed pairs across 1,177 catalogue records in 556 groups.
+
+- Four new proposals extend two earlier ones in the Balaam narrative. Search for R1231 to find the six links among seven pieces.
+- R1209 connects two parts of an Isaiah scroll, bringing four pieces together. A gap of about 4.5 mm remains between two pieces. We count three links.
+- R1238 connects a quotation from Amos to a Judaeo-Arabic explanation. One catalogue cross-reference remains unresolved. R1236 distinguishes two successive lines ending in “twenty” in Ezekiel.
+- We added a source for the poem in R1034 and a handlist caution for R530. All 44 warnings from the stricter retest remain in place. We updated the methods paper and retained both case studies.
+
 ## v0.7 · 31 December 2026
 
 We added 256 proposals and withdrew two. The register now contains 554 pairs across 1,052 catalogue records in 502 groups.

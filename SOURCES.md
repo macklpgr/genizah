@@ -54,6 +54,32 @@ The register uses short research notes. These describe why a pair is worth check
 - R663 compares T-S AS 123.119 with T-S AS 118.263. Both have general poetry descriptions. A reference in [Paʿamim 162, p. 39](https://files.ybz.org.il/periodicals/peamim/162/Pe%27amim_162.2.pdf#page=29) concerns T-S **NS** 123.119, a different series. NS 109.19 and AS 197.558 preserve parallel texts.
 - R665 compares ENA NS 77.601 with ENA 2857.14. The Jewish Theological Seminary catalogue lists a Haggadah among the contents of ENA 2857. A reference to the Palestinian Targum in the same record gives no connection to the small fragment. EVR ARAB I 2939 and T-S NS 294.164 preserve parallel readings.
 
+## Checks for v0.8
+
+Mack Grenfell and Wilhelm Klopp contributed equally. Wilhelm Klopp and his AI assistant Chad proposed the W pairs in this edition. The R pairs came from Mack Grenfell’s search. We checked photographs of both fragments in all 71 additions. For the exact pairings, no earlier record found in the material checked. This assessment is limited by catalogue coverage, broad descriptions of whole boxes and editions we could not consult.
+
+### Earlier groupings and attributions
+
+- R1136 adds AS 94.253 to AS 94.74. Alan Elbaum had connected the latter with AS 94.72–73 and NS 217.17–18. For R530, handlist note 13938814 says AS 94.254 appears to continue the preceding fragment without giving a shelfmark. We could not consult Danzig, pp. 252 and 706.
+- R1168, R1216 and R1217 extend W543150. Friedberg note 95718814 orders AS 95.133, .132, .134 and .131. Mordechai A. Friedman identifies Gersonides. We propose placements on four leaves of AS 82.53. We could not check Hurvitz’s Westminster catalogue, p. 53.
+- R1170 links two previously studied sets. Brody no. 2561 discusses NS 256.37, NS 256.84 and NS 257.11. Cambridge already connects [L-G Misc. 56](https://cudl.lib.cam.ac.uk/view/MS-LG-MISC-00056/1) with [L-G Talmud II.8](https://cudl.lib.cam.ac.uk/view/MS-LG-TALMUD-00002-00008/1). We could not consult Hurvitz, p. 174.
+- R1213 adds AS 95.151 to AS 95.99. Friedberg groups AS 95.99 with AS 80.135. A Herzog note questions whether the latter two belong to the same manuscript.
+- W543159 adds AS 92.110 to AS 95.198. Adiel Breuer previously linked AS 95.198 with AS 87.383 and AS 89.105. The larger group includes Manchester B 2635 and B 4710, ENA 2176.4 and ENA 3669.5–7.
+- W545244 adds AS 88.186 to AS 74.103. Simcha Emanuel identified Bahya on Leviticus 18. Ezra Chwat is credited with the link to AS 143.102. A different record lists AS 74.103 with NS 254.49, AS 91.95, AS 143.103 and AS 143.357.
+- W552273 concerns AS 69.143 and AS 72.60. Cambridge already connects AS 72.60 with AS 72.137, row 6, no. 5.
+
+In the [Geniza Fragments Status index](https://kashi-noam.github.io/geniza-fragments-status/#joins) the four relevant groups were 394 (R1170), 8894 (R1213), 8614 (W543159) and 8816 (W545244). Each contained only one member of the proposed pair.
+
+### Readings and open questions
+
+- R1034 quotes Moses ibn Ezra, *Tarshish* 7, no. 69. See the [Ben-Yehuda entry for ערב](https://benyehuda.org/dict/24412/52246).
+- R1049 adds AS 87.78 to a Haggadah identified by Uri Ehrlich. A publication note about Dubovick’s 2011 edition applies to the whole box of 452 items. Both photographs show handwriting.
+- R1132, R1133 and R1209 connect four Isaiah fragments. Davis and Outhwaite IV, nos. 6657 and 6976, describe the two pieces in R1209 separately. The surviving marks on AS 65.109 do not settle the question of cantillation.
+- R1238 compares Shivtiel and Niessen nos. 6517 and 7142 with Brody no. 3589. A Herzog reference to nos. 2577–78 supplies no shelfmark. We could not resolve it.
+- R1247 adds a wedge to Misc. 8.47, identified by the Cambridge Genizah Research Unit as Saadya’s introduction to Isaiah. See Shivtiel and Niessen no. 4822 for NS 261.84.
+- R1248 compares Davis and Outhwaite III, pp. 52 and 223. They record part of Proverbs 10:28 in the margin of AS 4.104. The omission on AS 17.202 is the link proposed here.
+- W608450 compares a Cambridge description under Amram Gaon with Brody no. 1805, Shivtiel and Niessen no. 3233 and Uri Ehrlich’s attribution to Saadiah. The shared prayers alone cannot determine the source.
+
 ## Checks for v0.7
 
 Mack Grenfell and Wilhelm Klopp share equal project credit. The W proposals in this batch came from Wilhelm Klopp’s work with his AI assistant Chad. Both teams found W552300 independently. The R proposals came from Mack Grenfell’s search. Both teams checked the evidence. The comparison with Genuzot transcription groups that prompted the two withdrawals came from Wilhelm Klopp’s team. A shared record establishes an earlier grouping even if the transcription itself belongs to another text.
