@@ -54,6 +54,13 @@ The register uses short research notes. These describe why a pair is worth check
 - R663 compares T-S AS 123.119 with T-S AS 118.263. Both have general poetry descriptions. A reference in [Paʿamim 162, p. 39](https://files.ybz.org.il/periodicals/peamim/162/Pe%27amim_162.2.pdf#page=29) concerns T-S **NS** 123.119, a different series. NS 109.19 and AS 197.558 preserve parallel texts.
 - R665 compares ENA NS 77.601 with ENA 2857.14. The Jewish Theological Seminary catalogue lists a Haggadah among the contents of ENA 2857. A reference to the Palestinian Targum in the same record gives no connection to the small fragment. EVR ARAB I 2939 and T-S NS 294.164 preserve parallel readings.
 
+## Corrections in v0.8.1
+
+A priority audit on 31 December found earlier readings of two pairs we had listed in v0.7 without credit.
+
+- **R1030**, T-S Ar. 16.14 part 1 and T-S Ar. 25.102. The pairing and a reading of both sides were published on 23 December 2026 in [Why could Elijah see no one?](https://github.com/elielster/sci-archive/releases/tag/sci-bf), in the archive of the GitHub account elielster. That work is also AI-assisted and awaits specialist review. Its author reports that Friedberg’s visual search had already paired the shelfmarks. We have not checked that separately.
+- **R978**, T-S F 1(2).30 and T-S AS 98.10. Transcription files 20000010092031 and 20000010086281 by the FGP Transcriptions Team list only these two pieces and run across the break on both sides. We consulted them in the [7 December GenizahSearch release](https://github.com/gershuni/GenizahSearch/releases/tag/offline-3).
+
 ## Checks for v0.8
 
 Mack Grenfell and Wilhelm Klopp contributed equally. Wilhelm Klopp and his AI assistant Chad proposed the W pairs in this edition. The R pairs came from Mack Grenfell’s search. We checked photographs of both fragments in all 71 additions. For the exact pairings, no earlier record found in the material checked. This assessment is limited by catalogue coverage, broad descriptions of whole boxes and editions we could not consult.
@@ -84,7 +91,7 @@ In the [Geniza Fragments Status index](https://kashi-noam.github.io/geniza-fragm
 
 Mack Grenfell and Wilhelm Klopp share equal project credit. The W proposals in this batch came from Wilhelm Klopp’s work with his AI assistant Chad. Both teams found W552300 independently. The R proposals came from Mack Grenfell’s search. Both teams checked the evidence. The comparison with Genuzot transcription groups that prompted the two withdrawals came from Wilhelm Klopp’s team. A shared record establishes an earlier grouping even if the transcription itself belongs to another text.
 
-For the 256 additions, no earlier record found for the exact pair in the material checked. Coverage varies. Some descriptions cover a whole box, some editions were unavailable and many fragments have no indexed transcription group. We checked photographs of both pieces for handwriting. A catalogue table calls NS 86.88 printed, but the letter forms and long pen strokes in W602445 suggest otherwise.
+For the 256 additions, no earlier record found for the exact pair in the material checked at the time. Earlier readings of R1030 and R978 have since been credited above. Coverage varies. Some descriptions cover a whole box, some editions were unavailable and many fragments have no indexed transcription group. We checked photographs of both pieces for handwriting. A catalogue table calls NS 86.88 printed, but the letter forms and long pen strokes in W602445 suggest otherwise.
 
 - W54001 builds on the [known dated leaf](https://geniza.princeton.edu/en/documents/25868/). [Gil, no. 549](https://geniza.princeton.edu/en/documents/1454/) already supplies the end of the priestly title. The continuation of the buyer’s line remains tentative.
 - For W589360, Brody no. 1380 groups NS 177.68 with NS 177.69. The proposal here concerns AS 89.211.

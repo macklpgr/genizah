@@ -2,6 +2,15 @@
 
 Mack Grenfell and Wilhelm Klopp · Equal contributors
 
+## v0.8.1 · 2 January 2027
+
+We credited earlier readings of two pairs. No pairs were added or withdrawn, so the register still contains 625 proposed pairs across 1,177 catalogue records in 556 groups.
+
+- **R1030** was published first by another AI-assisted project, in [Why could Elijah see no one?](https://github.com/elielster/sci-archive/releases/tag/sci-bf) on 23 December 2026. It pairs the same two pieces and reads across the break on both sides. We added R1030 on 31 December.
+- **R978** was already read as one text by the FGP Transcriptions Team. Two of their records list only these two pieces.
+
+Both notes in the register now say so. See [sources and credits](SOURCES.md).
+
 ## v0.8 · 1 January 2027
 
 We added 71 pairs and withdrew none. The register now contains 625 proposed pairs across 1,177 catalogue records in 556 groups.

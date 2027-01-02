@@ -1,14 +1,14 @@
 # Putting the Cairo Genizah back together
 
-**Mack Grenfell and Wilhelm Klopp** · Equal contributors · 1 January 2027 · v0.8
+**Mack Grenfell and Wilhelm Klopp** · Equal contributors · 2 January 2027 · v0.8.1
 
-[Explore the register](https://mackgrenfell.com/genizah) · [Download CSV](https://raw.githubusercontent.com/macklpgr/genizah/v0.8/register.csv) · [Read the JSON](register.json) · [Suggest a correction](https://github.com/macklpgr/genizah/issues)
+[Explore the register](https://mackgrenfell.com/genizah) · [Download CSV](https://raw.githubusercontent.com/macklpgr/genizah/v0.8.1/register.csv) · [Read the JSON](register.json) · [Suggest a correction](https://github.com/macklpgr/genizah/issues)
 
 A physician in Fusṭāṭ was accused of taking timber. In one proposed reconstruction, the men’s names survive in Cambridge and their fathers’ names in Oxford. Two words break in the middle. Try [putting the lines back together](https://mackgrenfell.com/genizah) or compare [Cambridge](https://geniza.princeton.edu/en/documents/7600/) with [Oxford](https://geniza.princeton.edu/en/documents/2473/).
 
 This release contains **625 proposed pairs** connecting **1,177 catalogue records in 556 groups**. The smallest set of links connecting each group contains 621 edges in total. A link can be part of a torn sheet, a shared leaf with missing material or a page sequence within a book. Some pairs add to groups already identified by other researchers. We make no blanket claim of priority or external confirmation.
 
-Version 0.8 adds 71 proposals. In [R1231](https://mackgrenfell.com/genizah#R1231), two dots on a torn tip sit just below a letter in Balaam’s name. Six proposed joins now connect seven pieces of that manuscript. Earlier versions withdrew three pairs from a printed book and two already grouped in transcription records. The [change log](CHANGELOG.md) gives the reasons, and `register.json` keeps withdrawn pairs in a separate list.
+Version 0.8.1 credits earlier readings of R1030 and R978. Version 0.8 added 71 proposals. In [R1231](https://mackgrenfell.com/genizah#R1231), two dots on a torn tip sit just below a letter in Balaam’s name. Six proposed joins now connect seven pieces of that manuscript. Earlier versions withdrew three pairs from a printed book and two already grouped in transcription records. The [change log](CHANGELOG.md) gives the reasons, and `register.json` keeps withdrawn pairs in a separate list.
 
 ## How sure are we?
 
@@ -42,7 +42,7 @@ Run `python3 verify.py` with Python 3.9 or later to compare the two formats, val
 
 ## Citation and corrections
 
-Grenfell, Mack and Wilhelm Klopp (2027). *Putting the Cairo Genizah back together*. [Version 0.8](https://github.com/macklpgr/genizah/releases/tag/v0.8). The [Zenodo archive](https://doi.org/10.5281/zenodo.25730895) is updated separately. Check the version number before citing an archive DOI.
+Grenfell, Mack and Wilhelm Klopp (2027). *Putting the Cairo Genizah back together*. [Version 0.8.1](https://github.com/macklpgr/genizah/releases/tag/v0.8.1). The [Zenodo archive](https://doi.org/10.5281/zenodo.25730895) is updated separately. Check the version number before citing an archive DOI.
 
 Please include the case ID and both shelfmarks in an issue, with a reference or observable reason for the correction. Cite the version you used. A later release may amend or withdraw a case, with the reason recorded in [the change log](CHANGELOG.md).
 
